@@ -18,3 +18,5 @@ console.log(c);
 // console.log(b)  
 // output = hello geeks and 10
 
+Console = "monika";
+console.log(Console)
