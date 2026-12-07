@@ -10,3 +10,20 @@
 Variables can be declared using var, let, or const.
 JavaScript is dynamically typed, so types are decided at runtime.
 You don’t need to specify a data type when creating a variable.
+
+3. When naming variables in JavaScript, follow these rules
+
+Variable names must begin with a letter, underscore (_), or dollar sign ($).
+Subsequent characters can be letters, numbers, underscores, or dollar signs.
+Variable names are case-sensitive (e.g., age and Age are different variables).
+Reserved keywords (like function, class, return, etc.) cannot be used as variable names.
+
+example = 
+          fullname = "monika";
+          FULLNAME = "kriti";
+          console.log(fullname)
+          console.log(FULLNAME)
+          both have the different output monika and kriti
+
+          
+

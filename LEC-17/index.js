@@ -12,8 +12,16 @@ console.log(age)
 price = 99.89;
 console.log(price)
 
- x=null;
+x=null;
  console.log(x)
 
-  y=undefined;
+y=undefined;
  console.log(y)
+
+ isfollow = true;
+console.log(isfollow)
+
+ isfollow = false;
+console.log(isfollow)
+
+
