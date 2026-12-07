@@ -35,13 +35,13 @@ var b = 10;
 console.log(a);
 console.log(b);
 
-let is a keyword in JavaScript used to declare variables and it is Block-scoped and not hoisted to the top, suitable for mutable variables
+ * let is a keyword in JavaScript used to declare variables and it is Block-scoped and not hoisted to the top, suitable for mutable variables
 let a = 12
 let b = "gfg";
 console.log(a);
 console.log(b);
 
-const is a keyword in JavaScript used to declare variables and it is Block-scoped, immutable bindings that can't be reassigned, though objects can still be mutated.
+ * const is a keyword in JavaScript used to declare variables and it is Block-scoped, immutable bindings that can't be reassigned, though objects can still be mutated.
 const a = 5
 let b = "gfg";
 console.log(a);

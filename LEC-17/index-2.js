@@ -26,3 +26,11 @@ let fullname = "monika"
 let age = 24;
 let totalprice = 10000;
 console.log(fullname);
+
+const PI = 3.14;
+console.log(PI);
+
+// blocks in javascript 
+
+
+
