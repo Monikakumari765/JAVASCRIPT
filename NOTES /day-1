@@ -27,3 +27,22 @@ example =
 
           full name 
      * reserved keyword = break, case, catch, continue, default, do, else, finally, for, if, return, switch, throw, try, while , class, const, export, extends, function, import, new, super, this, var, with , debugger, delete, in, instanceof, typeof, void , false, null, true, enum
+
+4. Declaring Variables in JavaScript
+Before ES6 (2015): Variables were declared only with var, which is function-scoped and global-scoped, causing issues like hoisting and global pollution.
+var a = "Hello Geeks";
+var b = 10;
+console.log(a);
+console.log(b);
+
+let is a keyword in JavaScript used to declare variables and it is Block-scoped and not hoisted to the top, suitable for mutable variables
+let a = 12
+let b = "gfg";
+console.log(a);
+console.log(b);
+
+const is a keyword in JavaScript used to declare variables and it is Block-scoped, immutable bindings that can't be reassigned, though objects can still be mutated.
+const a = 5
+let b = "gfg";
+console.log(a);
+console.log(b);
