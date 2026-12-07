@@ -30,7 +30,8 @@ console.log(fullname);
 const PI = 3.14;
 console.log(PI);
 
-// blocks in javascript 
+// datatypes in javascript 
+ 
 
 
 

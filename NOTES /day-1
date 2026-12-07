@@ -46,3 +46,7 @@ const a = 5
 let b = "gfg";
 console.log(a);
 console.log(b);
+
+5. Variables: Declared using var, let, and const to store data values.
+  *  Primitive Data Types: Includes Number, String, Boolean, Null, Undefined, BigInt, and Symbol.
+  * Non-Primitive Data Types: Includes Object, Array, and Function used to store complex data.
