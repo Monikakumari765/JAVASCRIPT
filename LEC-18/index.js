@@ -1,2 +1,24 @@
-let x = BigInt("123");
-let y = Symbol("hello");
+// let x = BigInt("123");
+// let y = Symbol("hello");
+// // bigint and symbol
+
+// let n = 42;
+// let pi = 3.14;
+// // numeric 
+
+// let s = "Hello, World!";
+// // string
+
+// let bool= true;
+
+// let notAssigned;
+// console.log(notAssigned);
+
+// let empty = null;
+
+let obj = {
+    name: "Amit",
+    age: 25
+};
+console.log(obj["age"]);
+console.log(obj.age);
