@@ -26,5 +26,4 @@ example =
           both have the different output monika and kriti
 
           full name 
-          
-
+     * reserved keyword = break, case, catch, continue, default, do, else, finally, for, if, return, switch, throw, try, while , class, const, export, extends, function, import, new, super, this, var, with , debugger, delete, in, instanceof, typeof, void , false, null, true, enum

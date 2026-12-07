@@ -20,3 +20,9 @@ console.log(c);
 
 Console = "monika";
 console.log(Console)
+
+// for any variable declare we use let keyword 
+let fullname = "monika"
+let age = 24;
+let totalprice = 10000;
+console.log(fullname);
