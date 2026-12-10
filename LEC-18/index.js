@@ -34,3 +34,13 @@ const student = {
 student["age"] = student["age"] + 1;
 
 console.log(student["cgpa"]);
+
+
+// create a constant object called "product" to store information shown in the picture 
+const product = {
+    name: "Product Name",
+    price: 1000,
+    rating: 4.5,
+    offer: true,
+};
+console.log(product);
