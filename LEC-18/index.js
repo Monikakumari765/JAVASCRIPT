@@ -43,4 +43,13 @@ const product = {
     rating: 4.5,
     offer: true,
 };
-console.log(product);
+// console.log(product);
+
+// create a  constant object called "profile" to store information shown in the picture
+const profile = {
+    username : "monika kumari",
+    isfollow : false,
+    followers :123,
+    following : 123 
+};
+console.log(profile);

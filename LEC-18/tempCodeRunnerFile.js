@@ -1,7 +1,7 @@
-let obj = {
-//     name: "Amit",
-//     age: 25
+const product = {
+//     name: "Product Name",
+//     price: 1000,
+//     rating: 4.5,
+//     offer: true,
 // };
-// console.log(obj["age"]);
-// console.log(obj.age);
-
+// console.log(product);
