@@ -18,3 +18,7 @@ console.log(b = b+1); //3
 console.log(a++); //4
 console.log(b++); //3
 
+ console.log("a++ = " , a++); //3 
+console.log("++a = " , ++a); //4
+
+
