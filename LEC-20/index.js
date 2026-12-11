@@ -32,13 +32,31 @@
 //  console.log("a = " , a);
 //  console.log("b += " , b);
 
-let a = 5;
-let b = 3;
- a -= 2; // a = a-2 
- b -= 1; // b = b-1
- console.log("a -= " , a);
- console.log("b -= " , b);
-// same for * , / , **
+// let a = 5;
+// let b = 3;
+//  a -= 1; // a = a-1 
+//  b -= 2; // b = b-2
+//  console.log("a = " , a);
+//  console.log("b += " , b);
 
+// // comparison operator 
+// let a = 5;
+// let b = 6;
+// console.log("a == b" ,a ==b ); // false 
+ 
+// let a = 5; // number 
+// let b = "5"; // string  fristly convert string into number then compare 
+// console.log("a == b" ,a ==b ); // true 
+// console.log("a === b" ,a ===b ); // false 
 
+// let a = 4;
+// let b = 3;
+// console.log("a > b" , a>b); //true 
+// console.log("a < b" , a< b);//false 
+// console.log("a <= b" , a<= b);//false
+// console.log("a >= b" , a>= b);//true 
 
+// logical operator 
+const a = true, b = false;
+console.log(a && b); // Logical AND
+console.log(a || b); // Logical OR

@@ -23,3 +23,6 @@ They are useful for making decisions in conditional statements.
  . > checks if the left value is greater than the right.
  . === checks for strict equality (both type and value).
 Other operators include <, <=, >=, and !==.
+
+4.logical operator - are mainly used to perform 
+the logical operations that determine the equality or difference between the values.
