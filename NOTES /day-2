@@ -26,3 +26,5 @@ Other operators include <, <=, >=, and !==.
 
 4.logical operator - are mainly used to perform 
 the logical operations that determine the equality or difference between the values.
+
+* conditional statments 
