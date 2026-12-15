@@ -41,5 +41,17 @@ The if-else statement executes one block of code if a condition is true and anot
 It ensures that exactly one of the two code blocks runs.
 
 3. else if Statement
-The else if statement is used to test multiple conditions in sequence. 
-It executes the first block whose condition evaluates to true.
+The else if statement is used to test multiple conditions in sequence.
+It executes the first block whose condition evaluates to true. 
+
+4. Using Ternary Operator ( ?: )
+The ternary operator is a compact shorthand for an if...else statement. 
+It is called “ternary” because it takes three operands:
+A condition to test.
+An expression to evaluate if the condition is true.
+An expression to evaluate if the condition is false.
+Syntax:
+condition ? expressionIfTrue : expressionIfFalse
+
+
+
