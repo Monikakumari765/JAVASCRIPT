@@ -39,3 +39,7 @@ If the condition evaluates to true, the code inside {} is executed; otherwise, i
 2. if-else Statement
 The if-else statement executes one block of code if a condition is true and another block if it is false. 
 It ensures that exactly one of the two code blocks runs.
+
+3. else if Statement
+The else if statement is used to test multiple conditions in sequence. 
+It executes the first block whose condition evaluates to true.

@@ -11,10 +11,21 @@
 
 
 // if else 
-    let age = 98;
-if(age >= 18){
-    console.log("ready to vote");
-}
-else {
-    console.log("not ready to vote");
-}
+// let age = 25;
+
+// if (age >= 18) {
+//     console.log("Adult")
+// } else {
+//     console.log("Not an Adult")
+// };
+
+// else if 
+const x = 0;
+
+if (x > 0) {
+    console.log("Positive.");
+} else if (x < 0) {
+    console.log("Negative.");
+} else {
+    console.log("Zero.");
+};
