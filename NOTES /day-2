@@ -28,3 +28,14 @@ Other operators include <, <=, >=, and !==.
 the logical operations that determine the equality or difference between the values.
 
 * conditional statments 
+JavaScript conditional statements are used to make decisions in a program based on given conditions. 
+They control the flow of execution by running different code blocks depending on whether a
+ condition is true or false.
+
+1. if statement 
+checks a condition written inside parentheses. 
+If the condition evaluates to true, the code inside {} is executed; otherwise, it is skipped.
+
+2. if-else Statement
+The if-else statement executes one block of code if a condition is true and another block if it is false. 
+It ensures that exactly one of the two code blocks runs.
