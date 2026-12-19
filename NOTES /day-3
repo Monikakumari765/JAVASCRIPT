@@ -1,1 +1,7 @@
 loops and string ;
+Loops in JavaScript allow a block of code to run multiple times as long as a given condition is satisfied. They help reduce repetition and make programs more efficient and organized.
+
+Loops continue running until the condition becomes false.
+They are useful for iterating over arrays, strings, and ranges of values.
+In JavaScript, there are three types of Loops :
+
