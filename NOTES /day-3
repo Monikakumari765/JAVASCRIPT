@@ -5,3 +5,4 @@ Loops continue running until the condition becomes false.
 They are useful for iterating over arrays, strings, and ranges of values.
 In JavaScript, there are three types of Loops :
 
+1.
